@@ -1,0 +1,24 @@
+@import "../dist/tokens.css";
+
+/* Example LCARS panel styles for ESPCompose UI surfaces */
+.espcompose-lcars-panel {
+  background: var(--lcars-color-surface-panel);
+  color: var(--lcars-color-text-primary);
+  border-radius: var(--lcars-radius-lg);
+  padding: var(--lcars-spacing-xl);
+  font-family: var(--lcars-typography-fontFamily-body);
+  transition: background-color var(--lcars-motion-duration-base) var(--lcars-motion-easing-standard);
+}
+
+.espcompose-lcars-panel__title {
+  font-family: var(--lcars-typography-fontFamily-display);
+  font-size: var(--lcars-typography-fontSize-xl);
+  line-height: var(--lcars-typography-lineHeight-tight);
+  color: var(--lcars-color-accent-orange);
+}
+
+.espcompose-lcars-panel__meta {
+  font-family: var(--lcars-typography-fontFamily-mono);
+  font-size: var(--lcars-typography-fontSize-sm);
+  color: var(--lcars-color-text-secondary);
+}
